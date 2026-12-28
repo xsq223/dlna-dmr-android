@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root xmlns="urn:schemas-upnp-org:device-1-0" xmlns:dlna="urn:schemas-dlna-org:device-1-0">
+  <specVersion>
+    <major>1</major>
+    <minor>0</minor>
+  </specVersion>
+  <device>
+    <deviceType>urn:schemas-upnp-org:device:MediaRenderer:1</deviceType>
+    <friendlyName>{{FRIENDLY_NAME}}</friendlyName>
+    <manufacturer>DLNA-DMR-Emulator</manufacturer>
+    <manufacturerURL>https://example.com/dlnadmr</manufacturerURL>
+    <modelDescription>Virtual DLNA Media Renderer (captions playback URLs)</modelDescription>
+    <modelName>Virtual Renderer</modelName>
+    <modelNumber>1.0</modelNumber>
+    <modelURL>https://example.com/dlnadmr</modelURL>
+    <serialNumber>0001</serialNumber>
+    <UDN>{{UDN}}</UDN>
+    <dlna:X_DLNADOC xmlns:dlna="urn:schemas-dlna-org:device-1-0">DMR-1.50</dlna:X_DLNADOC>
+    <presentationURL>http://{{IP}}:{{PORT}}/</presentationURL>
+    <serviceList>
+      <service>
+        <serviceType>urn:schemas-upnp-org:service:AVTransport:1</serviceType>
+        <serviceId>urn:upnp-org:serviceId:AVTransport</serviceId>
+        <SCPDURL>/avtransport.xml</SCPDURL>
+        <controlURL>/ctl/AVTransport</controlURL>
+        <eventSubURL>/evt/AVTransport</eventSubURL>
+      </service>
+      <service>
+        <serviceType>urn:schemas-upnp-org:service:RenderingControl:1</serviceType>
+        <serviceId>urn:upnp-org:serviceId:RenderingControl</serviceId>
+        <SCPDURL>/renderingcontrol.xml</SCPDURL>
+        <controlURL>/ctl/RenderingControl</controlURL>
+        <eventSubURL>/evt/RenderingControl</eventSubURL>
+      </service>
+      <service>
+        <serviceType>urn:schemas-upnp-org:service:ConnectionManager:1</serviceType>
+        <serviceId>urn:upnp-org:serviceId:ConnectionManager</serviceId>
+        <SCPDURL>/connectionmanager.xml</SCPDURL>
+        <controlURL>/ctl/ConnectionManager</controlURL>
+        <eventSubURL>/evt/ConnectionManager</eventSubURL>
+      </service>
+    </serviceList>
+  </device>
+</root>

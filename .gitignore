@@ -1,0 +1,21 @@
+# Gradle / 构建产物
+.gradle/
+build/
+local.properties
+
+# Android 产物
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Native / 其他
+.externalNativeBuild/
+.cxx/
+captures/

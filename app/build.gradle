@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.dlnadmr'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.dlnadmr"
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // 把 APK 输出复制到项目根的 dist/ 目录，方便取用
+    applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            outputFileName = "DlnaDmr-v${variant.versionName}-${variant.name}.apk"
+        }
+    }
+}
+
+dependencies {
+    // 零第三方依赖：SSDP / HTTP / SOAP 全部自实现
+}
